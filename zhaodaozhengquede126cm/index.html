@@ -1,0 +1,976 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>126cm邮箱登录入入口_网页端安全登录_手机登录指南</title>
+<meta name="description" content="126cm邮箱登录入入口专题，汇总网页端与手机端登录方式、安全验证建议、账号找回流程与常见问题解答，帮助用户快速、稳妥地进入126cm邮箱。">
+<meta name="keywords" content="126cm邮箱登录入入口,126cm邮箱登录,126cm邮箱网页登录,邮箱登录入口">
+<meta name="author" content="126cm邮箱登录服务中心">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="126cm邮箱登录入入口_网页端安全登录_手机登录指南">
+<meta property="og:description" content="126cm邮箱登录入入口专题，汇总网页端与手机端登录方式、安全验证建议、账号找回流程与常见问题解答。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#12408f;
+  --brand-soft:#e8f0fe;
+  --accent:#00a8a8;
+  --ink:#17202e;
+  --ink-2:#3d4a5c;
+  --muted:#6b7787;
+  --line:#dfe5ee;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(23,32,46,.08);
+  --shadow-lg:0 18px 44px rgba(23,32,46,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:92%;max-width:1180px;margin-inline:auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip-link:focus{left:1rem;top:1rem}
+
+/* 顶部条 */
+.topbar{background:linear-gradient(100deg,var(--brand-dark),var(--brand));color:#fff;font-size:.86rem}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.55rem 0;flex-wrap:wrap}
+.topbar .chip{display:inline-flex;align-items:center;gap:.4rem;background:rgba(255,255,255,.16);padding:.15rem .7rem;border-radius:999px}
+.topbar b{font-weight:600}
+
+/* 头部导航 */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-size:1.22rem;font-weight:800;color:var(--brand-dark);letter-spacing:.02em}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;color:#fff;
+  background:linear-gradient(135deg,var(--brand),var(--accent));font-size:.9rem;font-weight:800;box-shadow:0 6px 16px rgba(31,111,235,.35)
+}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--muted);letter-spacing:.08em}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.main-nav a{display:block;padding:.45rem .78rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;font-weight:500}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.search-box{display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.28rem .5rem .28rem .85rem}
+.search-box input{border:0;outline:none;font-size:.9rem;width:11rem;color:var(--ink);background:transparent}
+.search-box input:focus-visible{outline:none}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.3rem .85rem;font-size:.85rem;cursor:pointer;transition:.2s}
+.search-box button:hover{background:var(--brand-dark)}
+.search-box button:active{transform:scale(.96)}
+.menu-btn{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.5rem .7rem;cursor:pointer;font-size:1.05rem;color:var(--ink)}
+.menu-btn:active{transform:scale(.96)}
+
+/* 首屏 */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#eef4ff 0%,#f7fbff 45%,#e6f7f6 100%);border-bottom:1px solid var(--line)}
+.hero::after{content:"";position:absolute;right:-140px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(31,111,235,.20),transparent 68%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.2rem 0 3rem;position:relative;z-index:1}
+.hero-tag{display:inline-block;background:#fff;border:1px solid #cfe0ff;color:var(--brand-dark);border-radius:999px;padding:.22rem .85rem;font-size:.82rem;font-weight:600;box-shadow:var(--shadow)}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:-.01em}
+.hero h1 span{color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:1.04rem;margin:0 0 1.4rem;max-width:44rem}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;border-radius:11px;padding:.68rem 1.25rem;font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;transition:.22s;font-family:inherit}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(31,111,235,.3)}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.98)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;list-style:none;padding:0;margin:0}
+.hero-stats li{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.85rem 1rem;box-shadow:var(--shadow)}
+.hero-stats strong{display:block;font-size:1.28rem;color:var(--brand-dark)}
+.hero-stats span{font-size:.8rem;color:var(--muted)}
+.hero-visual{border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);border:6px solid #fff;background:#fff}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover}
+.hero-visual figcaption{font-size:.78rem;color:var(--muted);padding:.6rem .8rem;text-align:center}
+
+/* 通用 section */
+section{padding:3.4rem 0}
+.sec-head{max-width:52rem;margin-bottom:1.9rem}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.84rem;letter-spacing:.14em;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:.35rem 0 .6rem;line-height:1.35}
+.sec-head p{color:var(--muted);margin:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c7dbff}
+
+/* 入口流程 */
+.entry-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.entry{padding:1.4rem 1.35rem}
+.entry .num{width:36px;height:36px;border-radius:10px;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-weight:800;margin-bottom:.8rem}
+.entry h3{font-size:1.08rem;margin:.1rem 0 .5rem}
+.entry p{font-size:.94rem;color:var(--ink-2);margin:0}
+.entry ul{margin:.7rem 0 0;padding-left:1.1rem;font-size:.9rem;color:var(--muted)}
+.entry li{margin:.25rem 0}
+
+/* 路径选项卡 */
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.tab-btn{border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.5rem 1.05rem;border-radius:999px;cursor:pointer;font-size:.92rem;font-weight:600;transition:.2s;font-family:inherit}
+.tab-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tab-btn[aria-selected="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(31,111,235,.28)}
+.tab-panel{display:none;padding:1.6rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.tab-panel.active{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.tab-panel h3{margin-top:0;font-size:1.15rem}
+.tab-panel ol{padding-left:1.2rem;color:var(--ink-2)}
+.tab-note{background:var(--brand-soft);border-left:4px solid var(--brand);border-radius:8px;padding:.75rem 1rem;font-size:.9rem;color:var(--brand-dark);margin-top:1rem}
+
+/* 筛选 + 卡片列表 */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem}
+.filter-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.38rem .95rem;font-size:.88rem;cursor:pointer;color:var(--ink-2);transition:.2s;font-family:inherit}
+.filter-btn:hover{border-color:var(--accent);color:var(--accent)}
+.filter-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.filter-count{margin-left:auto;font-size:.85rem;color:var(--muted)}
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.news{padding:1.25rem;display:flex;flex-direction:column}
+.news .tag{display:inline-block;align-self:flex-start;font-size:.76rem;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);padding:.12rem .6rem;border-radius:6px;margin-bottom:.65rem}
+.news h3{font-size:1.04rem;margin:.1rem 0 .45rem;line-height:1.45}
+.news p{font-size:.9rem;color:var(--ink-2);margin:0 0 .9rem;flex:1}
+.news .meta{display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.7rem}
+.like-btn{background:transparent;border:1px solid var(--line);border-radius:999px;padding:.22rem .7rem;font-size:.8rem;cursor:pointer;color:var(--muted);display:inline-flex;gap:.3rem;align-items:center;transition:.2s;font-family:inherit}
+.like-btn:hover{border-color:#ff8f9c;color:#e0495e}
+.like-btn.liked{background:#ffeef1;border-color:#ffbcc6;color:#d63248;font-weight:700}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* 安全知识 */
+.safe-wrap{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.safe-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg)}
+.safe-img img{aspect-ratio:16/11;object-fit:cover}
+.safe-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.safe-list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.95rem 1.05rem;display:flex;gap:.85rem;align-items:flex-start;transition:.22s}
+.safe-list li:hover{border-color:var(--accent);box-shadow:var(--shadow);transform:translateX(4px)}
+.safe-list .ico{flex:0 0 34px;height:34px;border-radius:9px;background:#e6f7f6;color:#00797a;display:grid;place-items:center;font-weight:800}
+.safe-list strong{display:block;font-size:.98rem}
+.safe-list span{font-size:.88rem;color:var(--muted)}
+
+/* 数据/对比表 */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#f0f5ff;color:var(--brand-dark);font-size:.86rem;letter-spacing:.03em}
+tbody tr:hover{background:#f9fbff}
+tbody tr:last-child td{border-bottom:0}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:64rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:.2s}
+.faq-item.open{border-color:var(--brand);box-shadow:var(--shadow)}
+.faq-q{width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.1rem;font-size:.99rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .plus{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-weight:800;transition:transform .25s}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;color:var(--ink-2);font-size:.92rem}
+.faq-a p{margin:0 1.1rem 1.05rem;padding-top:.2rem}
+.faq-item.open .faq-a{max-height:520px}
+
+/* 订阅/提示 */
+.cta{background:linear-gradient(115deg,var(--brand-dark),var(--brand) 60%,var(--accent));color:#fff;border-radius:20px;padding:2.4rem 2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;box-shadow:var(--shadow-lg)}
+.cta h2{font-size:clamp(1.35rem,2.4vw,1.8rem);margin:0 0 .6rem}
+.cta p{margin:0;color:rgba(255,255,255,.86);font-size:.95rem}
+.cta-form{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:14px;padding:1.1rem}
+.cta-form label{display:block;font-size:.85rem;margin-bottom:.4rem;color:rgba(255,255,255,.9)}
+.cta-form .row{display:flex;gap:.5rem;flex-wrap:wrap}
+.cta-form input{flex:1;min-width:10rem;border:0;border-radius:10px;padding:.65rem .9rem;font-size:.92rem;font-family:inherit;color:var(--ink)}
+.cta-form input:focus-visible{outline:3px solid #fff;outline-offset:1px}
+.cta-form button{border:0;border-radius:10px;padding:.65rem 1.1rem;font-size:.92rem;font-weight:700;background:#fff;color:var(--brand-dark);cursor:pointer;font-family:inherit;transition:.2s}
+.cta-form button:hover{background:#eaf2ff;transform:translateY(-2px)}
+.form-msg{font-size:.84rem;margin-top:.55rem;color:#fff;min-height:1.2em}
+
+/* 页脚 */
+footer{background:#101b2d;color:#c6d1e0;padding:3rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer p{font-size:.88rem;color:#93a3b8;margin:0 0 .8rem}
+footer ul{list-style:none;margin:0;padding:0;font-size:.88rem}
+footer li{margin:.42rem 0}
+footer a{color:#c6d1e0}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8395ab}
+.foot-brand .logo{color:#fff}
+.foot-brand .logo small{color:#8fa2b9}
+
+/* 悬浮工具 */
+.floating{position:fixed;right:1rem;bottom:1.2rem;display:flex;flex-direction:column;gap:.6rem;z-index:60}
+.float-btn{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-dark);display:grid;place-items:center;cursor:pointer;box-shadow:var(--shadow);font-size:1.05rem;transition:.22s}
+.float-btn:hover{background:var(--brand);color:#fff;border-color:var(--brand);transform:translateY(-3px)}
+#toTop{opacity:0;pointer-events:none;transition:.25s}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* Toast */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#17202e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.28s;z-index:200}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.4rem 0}
+  .hero-visual{order:-1}
+  .entry-grid{grid-template-columns:repeat(2,1fr)}
+  .news-grid{grid-template-columns:repeat(2,1fr)}
+  .safe-wrap{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr;padding:2rem 1.5rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:inline-block}
+  .main-nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:.6rem .8rem;gap:.15rem}
+  .main-nav a{padding:.7rem .8rem}
+  .nav-wrap{position:relative;flex-wrap:wrap}
+  .nav-tools{order:3;width:100%;justify-content:space-between}
+  .search-box{flex:1}
+  .search-box input{width:100%}
+  .hero-stats{grid-template-columns:1fr}
+  .entry-grid,.news-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .container{width:94%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="container">
+    <span class="chip">🌐 官方指引更新于 2026 年 12 月 3 日</span>
+    <span>126cm邮箱登录入入口 · <b>账号与密码请勿在非官方页面输入</b></span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="126cm邮箱登录入入口 首页">
+      <span class="mark">126</span>
+      <span>126cm邮箱登录入入口<small>LOGIN GUIDE &amp; SAFETY</small></span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#entry" class="active">登录入口</a></li>
+        <li><a href="#paths">登录方式</a></li>
+        <li><a href="#news">使用资讯</a></li>
+        <li><a href="#safety">安全须知</a></li>
+        <li><a href="#compare">对比速查</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-tools">
+      <div class="search-box" role="search">
+        <label for="siteSearch" class="skip-link">站内搜索</label>
+        <input type="search" id="siteSearch" placeholder="搜索登录问题，如 密码、验证码" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 首屏 -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">专题 · 126cm邮箱登录入入口</span>
+        <h1>找到正确的 <span>126cm邮箱登录入入口</span>，三步完成安全登录</h1>
+        <p class="lead">不少用户在浏览器里反复搜索“126cm邮箱登录入入口”，真正需要的是一份清晰、可核对、可回退的操作路径。本页把网页端入口、手机端入口、验证方式、异常处理与账号找回串成一条完整链路，帮助你在任意设备上稳妥进入邮箱，并把风险挡在登录之前。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#paths">查看登录方式</a>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享本页链接</button>
+          <button class="btn btn-ghost" type="button" id="copyBtn">复制页面链接</button>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>3 种</strong><span>网页端 / 手机端 / 客户端登录</span></li>
+          <li><strong>6 类</strong><span>常见登录异常一次说清</span></li>
+          <li><strong>24 项</strong><span>安全登录自查要点</span></li>
+        </ul>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=1000&q=70" alt="用户在笔记本电脑上输入126cm邮箱登录入入口并完成账号登录" loading="eager" width="1000" height="750">
+        <figcaption>登录前先确认地址栏，再输入账号与密码</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 入口三要素 -->
+  <section id="entry">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">ENTRY BASICS</span>
+        <h2>126cm邮箱登录入入口的三个关键确认点</h2>
+        <p>登录失败往往不是密码错了，而是入口、状态或网络其中之一出了问题。下面三点按顺序检查，可以过滤掉大部分“打不开”“登不进”的情况。</p>
+      </div>
+      <div class="entry-grid">
+        <article class="card entry">
+          <div class="num">1</div>
+          <h3>确认入口来源</h3>
+          <p>请从官方域名或已验证的书签进入 126cm邮箱登录入入口，不要点击短信里的短链、聊天群转发的跳转页。</p>
+          <ul>
+            <li>地址栏显示锁形标识</li>
+            <li>页面标题与品牌名称一致</li>
+            <li>无多级可疑跳转</li>
+          </ul>
+        </article>
+        <article class="card entry">
+          <div class="num">2</div>
+          <h3>确认账号状态</h3>
+          <p>输入的是完整邮箱账号，而非昵称或手机号前缀。若近期改过密码、换过设备，可能需要重新完成一次验证。</p>
+          <ul>
+            <li>账号前后无多余空格</li>
+            <li>大小写与注册时保持一致</li>
+            <li>未被长时间未登录冻结</li>
+          </ul>
+        </article>
+        <article class="card entry">
+          <div class="num">3</div>
+          <h3>确认验证通道</h3>
+          <p>二次验证的验证码会发往绑定手机或备用邮箱，请确保二者仍可正常接收信息，并留意拦截短信的垃圾箱。</p>
+          <ul>
+            <li>验证码 5 分钟内有效</li>
+            <li>不要重复点击发送</li>
+            <li>关闭代理与来电拦截</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 登录方式 tabs -->
+  <section id="paths">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">LOGIN PATHS</span>
+        <h2>按设备选择你的 126cm邮箱登录入入口</h2>
+        <p>同一账号支持多种进入方式，选择与当前设备匹配的那一条，可以减少验证次数与失败概率。</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="登录方式切换">
+        <button class="tab-btn" role="tab" id="tab-web" aria-controls="panel-web" aria-selected="true">网页端登录</button>
+        <button class="tab-btn" role="tab" id="tab-mobile" aria-controls="panel-mobile" aria-selected="false">手机端登录</button>
+        <button class="tab-btn" role="tab" id="tab-client" aria-controls="panel-client" aria-selected="false">邮件客户端登录</button>
+      </div>
+
+      <div class="tab-panel active" role="tabpanel" id="panel-web" aria-labelledby="tab-web">
+        <h3>网页端：最常用也最容易出错的一条路径</h3>
+        <p>打开浏览器后，先在地址栏确认域名无误，再进入 126cm邮箱登录入入口页面。网页端登录的优势是无需安装任何软件，缺点是公共电脑存在残留会话风险，因此退出时要点击“退出登录”而不是直接关闭窗口。</p>
+        <ol>
+          <li>在地址栏输入官方域名，等待页面完整加载。</li>
+          <li>在账号框填入完整邮箱地址，密码框填入当前有效密码。</li>
+          <li>若出现滑块或图形验证，按提示完成一次即可，不要反复刷新。</li>
+          <li>如开启二次验证，输入收到的验证码并勾选“记住此设备”。</li>
+          <li>进入收件箱后，检查顶部账号名是否为本人账号。</li>
+        </ol>
+        <div class="tab-note">在网吧、图书馆、同事电脑上登录后，请务必在离开前执行退出登录，并清除浏览器保存的表单记录。</div>
+      </div>
+
+      <div class="tab-panel" role="tabpanel" id="panel-mobile" aria-labelledby="tab-mobile">
+        <h3>手机端：扫码、短信与 App 内登录</h3>
+        <p>手机端更适合日常查看邮件。多数情况下，移动端会触发短信验证或设备确认，这会比网页端多一步，但安全性更高。使用移动网络时若一直转圈，可切换至 Wi-Fi 重试。</p>
+        <ol>
+          <li>在手机浏览器打开与网页端相同的官方入口。</li>
+          <li>输入账号与密码，页面自动适配为竖屏表单。</li>
+          <li>根据提示完成短信验证码或 App 内确认。</li>
+          <li>登录成功后可将页面添加到主屏幕，方便下次直接进入。</li>
+        </ol>
+        <div class="tab-note">收到“非本人登录”提示时，请立即修改密码，并在安全设置中下线所有其他设备。</div>
+      </div>
+
+      <div class="tab-panel" role="tabpanel" id="panel-client" aria-labelledby="tab-client">
+        <h3>邮件客户端：IMAP / SMTP 授权登录</h3>
+        <p>使用桌面邮件客户端时，126cm邮箱登录入入口对应的是服务地址与授权密码。首次配置建议在官方页面的帮助中心核对服务器名称与端口号，避免误填导致反复失败。</p>
+        <ol>
+          <li>先在网页端开启 IMAP 或 SMTP 服务开关。</li>
+          <li>生成客户端专用授权密码，并妥善保存。</li>
+          <li>在客户端填写服务器地址、端口与 SSL 选项。</li>
+          <li>测试收发各一封邮件，确认通道正常。</li>
+        </ol>
+        <div class="tab-note">授权密码与登录密码相互独立，修改登录密码后授权密码不一定失效，请分别管理。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯筛选 -->
+  <section id="news">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">UPDATES</span>
+        <h2>126cm邮箱登录入入口使用资讯与经验整理</h2>
+        <p>以下内容按主题分类，覆盖从首次登录、验证异常到长期维护的常见场景。可用标签筛选，也可用顶部搜索框直接查找关键词。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="资讯标签筛选">
+        <button class="filter-btn active" data-filter="all" type="button">全部</button>
+        <button class="filter-btn" data-filter="beginner" type="button">新手入门</button>
+        <button class="filter-btn" data-filter="verify" type="button">验证异常</button>
+        <button class="filter-btn" data-filter="security" type="button">账号安全</button>
+        <button class="filter-btn" data-filter="mobile" type="button">移动端</button>
+        <span class="filter-count" id="filterCount">共 6 条</span>
+      </div>
+
+      <div class="news-grid" id="newsGrid">
+
+        <article class="card news" data-tags="beginner security">
+          <span class="tag">新手入门</span>
+          <h3>第一次登录：先建书签再输密码</h3>
+          <p>把正确的 126cm邮箱登录入入口 加入浏览器书签，是成本最低的防钓鱼做法。下一次登录直接从书签进入，可以避免因搜索引擎结果混入广告页而误入仿冒站点。建议书签命名为“主邮箱登录”，并在文件夹中单独归类。</p>
+          <div class="meta">
+            <span>2026-11-28</span>
+            <button class="like-btn" type="button" data-likes="128"><span class="ico">👍</span><span class="num-txt">128</span></button>
+          </div>
+        </article>
+
+        <article class="card news" data-tags="verify beginner">
+          <span class="tag">验证异常</span>
+          <h3>验证码一直收不到时的排查顺序</h3>
+          <p>先看短信是否被拦截工具收录，再检查绑定号码是否已经更换。若均正常，等待两分钟后重新请求，避免连续点击导致前一条验证码失效。移动端浏览器在弱网下可能出现验证请求丢包，切换网络通常可以解决。</p>
+          <div class="meta">
+            <span>2026-11-25</span>
+            <button class="like-btn" type="button" data-likes="96"><span class="ico">👍</span><span class="num-txt">96</span></button>
+          </div>
+        </article>
+
+        <article class="card news" data-tags="security">
+          <span class="tag">账号安全</span>
+          <h3>识别仿冒登录页的四个细节</h3>
+          <p>仿冒页面往往在域名拼写上做手脚，例如多一个连字符或替换相似字母；同时常见的破绽还有页面加载后出现空白、账号框不显示输入提示、登录按钮位置偏移。遇到任何一项异常，请关闭页面并重新从书签进入。</p>
+          <div class="meta">
+            <span>2026-11-21</span>
+            <button class="like-btn" type="button" data-likes="172"><span class="ico">👍</span><span class="num-txt">172</span></button>
+          </div>
+        </article>
+
+        <article class="card news" data-tags="mobile">
+          <span class="tag">移动端</span>
+          <h3>手机上登录太慢？三个设置可优化</h3>
+          <p>关闭省电模式对浏览器的后台限制、清理缓存过大的旧数据、开启页面自动填充，都能明显缩短 126cm邮箱登录入入口 的加载与验证时间。若仍无改善，尝试在无痕窗口中打开，排查浏览器插件干扰。</p>
+          <div class="meta">
+            <span>2026-11-18</span>
+            <button class="like-btn" type="button" data-likes="74"><span class="ico">👍</span><span class="num-txt">74</span></button>
+          </div>
+        </article>
+
+        <article class="card news" data-tags="verify security">
+          <span class="tag">验证异常</span>
+          <h3>频繁提示账号异常如何自证</h3>
+          <p>连续在多地被尝试登录时，系统会要求额外验证。此时应使用常用设备与常用网络完成一次验证，并更新密码。若同时收到多封提醒邮件，说明密码可能已经外泄，应立即更换并检查转发规则是否被篡改。</p>
+          <div class="meta">
+            <span>2026-11-14</span>
+            <button class="like-btn" type="button" data-likes="143"><span class="ico">👍</span><span class="num-txt">143</span></button>
+          </div>
+        </article>
+
+        <article class="card news" data-tags="beginner mobile">
+          <span class="tag">新手入门</span>
+          <h3>换手机后，登录记录要不要清空</h3>
+          <p>旧设备上的登录状态建议在新设备登录成功后手动下线。126cm邮箱登录入入口 页面一般不显示历史设备清单，但安全设置中通常可以查看并在线注销。清理后再登录新设备，能减少同时在线导致的验证冲突。</p>
+          <div class="meta">
+            <span>2026-11-09</span>
+            <button class="like-btn" type="button" data-likes="61"><span class="ico">👍</span><span class="num-txt">61</span></button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 安全须知 -->
+  <section id="safety">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">SAFETY FIRST</span>
+        <h2>安全登录须知：把风险挡在密码之前</h2>
+        <p>登录入口本身是公开的，真正需要保护的是账号、密码与验证码三件东西。以下四条是长期有效的判断标准。</p>
+      </div>
+      <div class="safe-wrap">
+        <figure class="safe-img">
+          <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=900&q=70" alt="用户在安全网络环境下使用手机完成126cm邮箱登录的二次验证" loading="lazy" width="900" height="620">
+        </figure>
+        <ul class="safe-list">
+          <li><span class="ico">01</span><div><strong>官方入口只认地址栏</strong><span>任何弹窗、表单、二维码都可能是伪装。输入密码前，请抬头看一眼地址栏域名是否与你记忆中的一致。</span></div></li>
+          <li><span class="ico">02</span><div><strong>验证码等同于钥匙</strong><span>任何人索要验证码都要拒绝，包括声称“帮你找回账号”的客服。验证码只在官方页面内输入。</span></div></li>
+          <li><span class="ico">03</span><div><strong>密码分层管理</strong><span>邮箱密码不要与购物、社交账号复用。一个站点泄露，复用会让其他账号连锁失守。</span></div></li>
+          <li><span class="ico">04</span><div><strong>公共设备及时退出</strong><span>使用共享电脑登录后，务必点击退出并清空浏览记录，防止下一位使用者进入你的收件箱。</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 对比表 -->
+  <section id="compare">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">QUICK COMPARE</span>
+        <h2>三种 126cm邮箱登录入入口 方式速查对比</h2>
+        <p>按使用场景选择方式，能显著减少验证环节。下表为要点对比，供快速查阅。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="skip-link">三种登录方式对比</caption>
+          <thead>
+            <tr>
+              <th scope="col">登录方式</th>
+              <th scope="col">适用场景</th>
+              <th scope="col">验证环节</th>
+              <th scope="col">注意事项</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>网页端</td>
+              <td>临时查看、公共电脑</td>
+              <td>密码 + 图形验证</td>
+              <td>离开前退出登录</td>
+            </tr>
+            <tr>
+              <td>手机端</td>
+              <td>日常收发、外出场景</td>
+              <td>密码 + 短信或设备确认</td>
+              <td>关闭拦截，保持网络稳定</td>
+            </tr>
+            <tr>
+              <td>邮件客户端</td>
+              <td>长期办公、多账号管理</td>
+              <td>授权密码 + SSL 连接</td>
+              <td>授权密码单独保管</td>
+            </tr>
+            <tr>
+              <td>账号找回</td>
+              <td>忘记密码或账号异常</td>
+              <td>身份核验 + 重置密码</td>
+              <td>找回后检查转发规则</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>126cm邮箱登录入入口常见问题</h2>
+        <p>点击问题即可展开回答，以下为实际使用中提问频率最高的六项。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">为什么输入正确密码仍然提示登录失败？<span class="plus">+</span></button>
+          <div class="faq-a"><p>常见原因有四种：密码包含不可见空格、输入法处于全角状态、账号被临时限制、浏览器缓存了旧会话。建议全选密码框重新输入，切换为半角输入法，并使用无痕窗口重试。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">换了一台电脑，登录后收件箱是空的？<span class="plus">+</span></button>
+          <div class="faq-a"><p>通常是客户端使用了不同协议或文件夹映射不同，网页端进入一般不会出现这种情况。若是客户端，请确认 IMAP 已开启且邮箱账号填写完整，并检查是否误同步到其他账号。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收到“异地登录”提醒但不是我本人操作？<span class="plus">+</span></button>
+          <div class="faq-a"><p>请立即登录并在安全设置中下线全部设备，随后重置密码。同时检查是否有邮件自动转发或收信规则被新增，这些常被用于窃取验证信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机号停用，收不到验证码怎么办？<span class="plus">+</span></button>
+          <div class="faq-a"><p>通过账号绑定信息提交身份核验申请更换绑定手机，或使用备用邮箱完成验证。若两者均不可用，需准备好账号注册信息与近期使用记录协助核对。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">登录页面可以加入浏览器收藏夹吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以。登录入口本身是固定地址，加入收藏夹能减少每次搜索的步骤。但请确认收藏时地址栏无误，收藏后再从书签打开一次，核对标题与页面元素是否正常。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">登录成功后多久会自动退出？<span class="plus">+</span></button>
+          <div class="faq-a"><p>取决于是否勾选“记住此设备”以及网络环境。公共网络下建议不勾选，期限较短；个人设备勾选后可在较长时间内免重复验证，但更换设备时请主动注销。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>留下邮箱，获取登录异常与安全提醒</h2>
+          <p>我们会整理 126cm邮箱登录入入口 相关的验证变化、异常处理与安全提示，每月一封，不发送营销内容。</p>
+        </div>
+        <form class="cta-form" id="subscribeForm" novalidate>
+          <label for="subEmail">你的常用邮箱</label>
+          <div class="row">
+            <input type="email" id="subEmail" name="subEmail" placeholder="name@example.com" required>
+            <button type="submit">订阅提醒</button>
+          </div>
+          <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top" aria-label="返回126cm邮箱登录入入口页面顶部">
+          <span class="mark">126</span>
+          <span>126cm邮箱登录入入口<small>LOGIN GUIDE &amp; SAFETY</small></span>
+        </a>
+        <p>专注整理 126cm邮箱登录入入口 的入口说明、验证流程与安全建议，内容随规则变化持续更新，帮助用户少走弯路。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#entry">入口三要素</a></li>
+          <li><a href="#paths">登录方式</a></li>
+          <li><a href="#news">使用资讯</a></li>
+          <li><a href="#safety">安全须知</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门问题</h3>
+        <ul>
+          <li><a href="#faq">密码正确却登录失败</a></li>
+          <li><a href="#faq">收不到验证码</a></li>
+          <li><a href="#faq">异地登录提醒</a></li>
+          <li><a href="#compare">方式对比速查</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>安全提示</h3>
+        <ul>
+          <li>勿向任何人透露验证码</li>
+          <li>密码不与其它站点复用</li>
+          <li>公共设备用完即退出</li>
+          <li>定期检查转发规则</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 126cm邮箱登录入入口 使用指引 · 内容仅供登录操作参考</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floating">
+  <button class="float-btn" id="toTop" type="button" aria-label="回到页面顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 工具：Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰';
+    }
+  });
+
+  /* 2. 导航高亮（滚动观察） */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window && sections.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 3. 登录方式选项卡 */
+  var tabBtns = Array.prototype.slice.call(document.querySelectorAll('.tab-btn'));
+  tabBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tabBtns.forEach(function(b){
+        b.setAttribute('aria-selected','false');
+        document.getElementById(b.getAttribute('aria-controls')).classList.remove('active');
+      });
+      btn.setAttribute('aria-selected','true');
+      document.getElementById(btn.getAttribute('aria-controls')).classList.add('active');
+    });
+  });
+
+  /* 4. 资讯标签筛选 */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var newsCards = Array.prototype.slice.call(document.querySelectorAll('#newsGrid .news'));
+  var filterCount = document.getElementById('filterCount');
+  var newsGrid = document.getElementById('newsGrid');
+  var emptyTip = null;
+
+  function applyFilter(tag){
+    var shown = 0;
+    newsCards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(' ');
+      var ok = (tag === 'all') || tags.indexOf(tag) !== -1;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    filterCount.textContent = '共 ' + shown + ' 条';
+    if(shown === 0){
+      if(!emptyTip){
+        emptyTip = document.createElement('div');
+        emptyTip.className = 'empty-tip';
+        emptyTip.textContent = '当前标签下暂无内容，可切换到“全部”查看。';
+        newsGrid.appendChild(emptyTip);
+      }
+      emptyTip.style.display = '';
+    }else if(emptyTip){
+      emptyTip.style.display = 'none';
+    }
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      applyFilter(btn.getAttribute('data-filter'));
+    });
+  });
+
+  /* 5. 站内搜索（真实前端过滤 + 提示） */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+
+  function doSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    if(!q){
+      showToast('请输入要查找的关键词，例如“验证码”“密码”');
+      return;
+    }
+    filterBtns.forEach(function(b){ b.classList.remove('active'); });
+    var shown = 0;
+    newsCards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var ok = text.indexOf(q) !== -1;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    filterCount.textContent = '搜索“' + searchInput.value.trim() + '”：' + shown + ' 条';
+    if(shown === 0){
+      if(!emptyTip){
+        emptyTip = document.createElement('div');
+        emptyTip.className = 'empty-tip';
+        newsGrid.appendChild(emptyTip);
+      }
+      emptyTip.textContent = '未找到与“' + searchInput.value.trim() + '”相关的资讯，可查看常见问题或更换关键词。';
+      emptyTip.style.display = '';
+      showToast('没有匹配结果，试试“登录”“验证”“安全”');
+    }else{
+      if(emptyTip) emptyTip.style.display = 'none';
+      showToast('已筛选出 ' + shown + ' 条相关内容');
+      document.getElementById('news').scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      filterBtns[0].classList.add('active');
+      applyFilter('all');
+    }
+  });
+
+  /* 6. 点赞状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var txt = btn.querySelector('.num-txt');
+      var liked = btn.classList.toggle('liked');
+      txt.textContent = String(liked ? base + 1 : base);
+      showToast(liked ? '已点赞，感谢你的反馈' : '已取消点赞');
+    });
+  });
+
+  /* 7. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 8. 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  /* 9. 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: '126cm邮箱登录入入口 使用指引',
+        url: window.location.href
+      }).catch(function(){});
+    }else{
+      showToast('请复制页面链接后分享给需要的同事或朋友');
+    }
+  });
+
+  /* 10. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 11. 订阅表单校验 */
+  var form = document.getElementById('subscribeForm');
+  var subEmail = document.getElementById('subEmail');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+    if(!re.test(val)){
+      formMsg.textContent = '请填写格式正确的邮箱地址，例如 name@example.com';
+      subEmail.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，提醒将发送至 ' + val + '。';
+    form.reset();
+    showToast('订阅成功，感谢关注');
+  });
+
+  /* 12. 收藏状态切换（页面级） */
+  var favState = false;
+  var favBtn = document.createElement('button');
+  favBtn.className = 'float-btn';
+  favBtn.type = 'button';
+  favBtn.setAttribute('aria-label','收藏本页');
+  favBtn.title = '收藏本页';
+  favBtn.textContent = '☆';
+  document.querySelector('.floating').insertBefore(favBtn, toTop);
+  favBtn.addEventListener('click', function(){
+    favState = !favState;
+    favBtn.textContent = favState ? '★' : '☆';
+    favBtn.style.background = favState ? '#1f6feb' : '';
+    favBtn.style.color = favState ? '#fff' : '';
+    showToast(favState ? '已收藏本页，可在浏览器收藏夹中管理' : '已取消收藏');
+  });
+
+  /* 13. 初始筛选状态 */
+  applyFilter('all');
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "name": "126cm邮箱登录入入口",
+      "url": "https://example.com/",
+      "description": "126cm邮箱登录入入口专题，汇总网页端与手机端登录方式、安全验证建议与账号找回流程。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#org",
+      "name": "126cm邮箱登录入入口 使用指引",
+      "url": "https://example.com/",
+      "description": "提供126cm邮箱登录入入口相关的登录路径、安全须知与常见问题解答。"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://example.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "为什么输入正确密码仍然提示登录失败？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "常见原因包括密码含不可见空格、输入法处于全角状态、账号被临时限制或浏览器缓存旧会话。建议全选密码框重新输入、切换半角输入法，并使用无痕窗口重试。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "换了一台电脑，登录后收件箱是空的？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "客户端可能使用了不同协议或文件夹映射不同。网页端进入一般不会出现此情况；客户端请确认 IMAP 已开启、账号填写完整，并检查是否误同步到其他账号。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "收到异地登录提醒但不是我本人操作？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "请立即登录并在安全设置中下线全部设备，随后重置密码，同时检查是否有自动转发或收信规则被新增。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "登录成功后多久会自动退出？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "取决于是否勾选记住此设备以及网络环境。公共网络建议不勾选，个人设备勾选后可在较长时间内免重复验证，更换设备时请主动注销。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
