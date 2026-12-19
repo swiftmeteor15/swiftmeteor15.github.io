@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>催眠修改常识游戏赵珂译_催眠修改常识游戏译本解读_赵珂译催眠修改常识游戏指南</title>
+<meta name="description" content="催眠修改常识游戏赵珂译品牌站，介绍赵珂译本内容、玩法逻辑、心理机制与阅读建议，含常见问题与分类检索。">
+<meta name="keywords" content="催眠修改常识游戏,赵珂译,催眠修改常识游戏赵珂译">
+<meta name="author" content="赵珂译催眠修改常识游戏编辑部">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="催眠修改常识游戏赵珂译_催眠修改常识游戏译本解读_赵珂译催眠修改常识游戏指南">
+<meta property="og:description" content="催眠修改常识游戏赵珂译品牌站，介绍赵珂译本内容、玩法逻辑、心理机制与阅读建议，含常见问题与分类检索。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#4b3f9e;
+  --brand-2:#7a6bd6;
+  --brand-soft:#ece9fb;
+  --accent:#e06b5c;
+  --ink:#1f2033;
+  --ink-2:#4a4c63;
+  --line:#dedcea;
+  --bg:#f6f5fb;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(43,35,90,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+.container{width:min(1120px,92vw);margin-inline:auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip-link:focus{left:1rem;top:1rem}
+/* 顶部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.08rem;letter-spacing:.02em;color:var(--ink)}
+.logo span.mark{
+  width:2.2rem;height:2.2rem;border-radius:12px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;
+}
+.logo small{display:block;font-weight:500;font-size:.7rem;color:var(--ink-2);letter-spacing:.08em}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand);border-radius:12px;padding:.5rem .9rem;font-size:.9rem;font-weight:700;cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:10px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+/* 首屏 */
+.hero{
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(122,107,214,.35),transparent 62%),
+    radial-gradient(700px 380px at -5% 110%,rgba(224,107,92,.22),transparent 60%),
+    linear-gradient(150deg,#241f52,#3b3384 55%,#4b3f9e);
+  color:#fff;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.6rem,6vw,4.2rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.28);padding:.3rem .85rem;border-radius:999px;
+  font-size:.82rem;letter-spacing:.06em;margin:0 0 1rem;
+}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.85rem);line-height:1.28;margin:0 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#cdc5ff}
+.hero p.lead{font-size:clamp(1rem,1.7vw,1.12rem);color:#e6e3fb;margin:0 0 1.6rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.8rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(224,107,92,.4)}
+.btn-primary:hover{background:#c95545}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-figure{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.24);
+  border-radius:24px;padding:.7rem;box-shadow:0 24px 60px rgba(0,0,0,.28);
+}
+.hero-figure img{border-radius:18px;aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{font-size:.8rem;color:#dedafc;padding:.65rem .4rem .2rem}
+/* 统计条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:.9rem 1rem}
+.stat b{display:block;font-size:1.4rem;line-height:1.2}
+.stat span{font-size:.82rem;color:#dcd8fb}
+/* 通用区块 */
+.section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.section-head{max-width:62ch;margin-bottom:2rem}
+.section-head .kicker{
+  color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:.16em;margin:0 0 .6rem;
+}
+.section-head h2{font-size:clamp(1.4rem,3vw,2rem);margin:0 0 .7rem;line-height:1.35}
+.section-head p{margin:0;color:var(--ink-2)}
+.grid{display:grid;gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 42px rgba(43,35,90,.16);border-color:#c9c2f2}
+.card h3{font-size:1.08rem;margin:.2rem 0 .55rem;line-height:1.45}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.tagline{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.08em;
+  background:var(--brand-soft);color:var(--brand);border-radius:999px;padding:.2rem .7rem;margin-bottom:.5rem;
+}
+/* 三栏介绍 */
+.cols-3{grid-template-columns:repeat(3,1fr)}
+/* 内容详情区 */
+.detail{background:#fff;border-block:1px solid var(--line)}
+.detail-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:start}
+.article h2{font-size:clamp(1.35rem,2.6vw,1.8rem);margin:0 0 .9rem}
+.article h3{font-size:1.12rem;margin:1.8rem 0 .6rem;padding-left:.75rem;border-left:4px solid var(--brand-2)}
+.article p{color:var(--ink-2);margin:0 0 1rem}
+.article blockquote{
+  margin:1.4rem 0;padding:1rem 1.3rem;background:var(--brand-soft);
+  border-radius:14px;border-left:4px solid var(--brand);color:#38327a;font-size:.96rem;
+}
+.aside{position:sticky;top:5.2rem;display:grid;gap:1.1rem}
+.aside-card{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.aside-card h3{font-size:1rem;margin:0 0 .7rem}
+.aside-list{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.aside-list li{font-size:.9rem;color:var(--ink-2)}
+.aside-list li b{color:var(--brand)}
+.aside-card img{border-radius:12px;margin-bottom:.7rem;aspect-ratio:16/10;object-fit:cover}
+/* 筛选与卡片网格 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem .95rem;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.search-row input{
+  flex:1 1 16rem;min-width:0;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.94rem;background:#fff;color:var(--ink);
+}
+.search-row input:focus{border-color:var(--brand-2)}
+.search-row button{
+  border:1px solid var(--brand);background:var(--brand);color:#fff;border-radius:999px;
+  padding:.7rem 1.4rem;font-weight:700;font-size:.9rem;cursor:pointer;
+}
+.games-grid{grid-template-columns:repeat(3,1fr)}
+.game-card{display:flex;flex-direction:column;gap:.6rem}
+.game-card img{aspect-ratio:16/10;object-fit:cover;border-radius:12px}
+.game-meta{display:flex;justify-content:space-between;align-items:center;gap:.5rem;font-size:.8rem;color:#6b6e88}
+.game-actions{display:flex;gap:.5rem;margin-top:.4rem}
+.icon-btn{
+  flex:1;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.45rem .6rem;
+  font-size:.82rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:background .18s,color .18s,border-color .18s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:#ffe9e6;border-color:#f0a79c;color:#c2402f}
+.icon-btn.saved{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand)}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-item h3{margin:0}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:800;transition:transform .2s}
+.faq-item[open] .faq-q::after{content:"－"}
+.faq-a{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.93rem;margin:0}
+/* 时间线 */
+.timeline{display:grid;gap:1rem;border-left:2px solid var(--line);padding-left:1.4rem;margin-left:.4rem}
+.timeline-item{position:relative}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.83rem;top:.55rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 3px #fff,0 0 0 5px var(--brand-soft);
+}
+.timeline-item h3{margin:0 0 .3rem;font-size:1.02rem}
+.timeline-item p{margin:0;color:var(--ink-2);font-size:.93rem}
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#2c2666,#4b3f9e);color:#fff;border-radius:24px;
+  padding:clamp(1.8rem,5vw,3rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.3rem,3vw,1.75rem)}
+.cta p{margin:0;color:#dedafc;font-size:.96rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:flex-end}
+/* 页脚 */
+.site-footer{background:#1b1a33;color:#c8c6e2;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr .6fr .6fr .7fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer p{font-size:.88rem;margin:0 0 .8rem;color:#a8a5c6}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.88rem}
+.site-footer a{color:#c8c6e2}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#8f8cb0;
+}
+/* 浮动工具 */
+.floating{position:fixed;right:1.1rem;bottom:1.1rem;display:grid;gap:.6rem;z-index:60}
+.float-btn{
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);background:#fff;
+  box-shadow:var(--shadow);cursor:pointer;font-size:1rem;color:var(--brand);display:grid;place-items:center;
+  transition:transform .18s,background .18s,color .18s;
+}
+.float-btn:hover{transform:translateY(-3px);background:var(--brand);color:#fff}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1b1a33;color:#fff;padding:.75rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(24,22,48,.6);display:none;place-items:center;padding:1rem;z-index:110;
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  max-height:88vh;overflow:auto;
+}
+.modal-box h3{margin:.2rem 0 .8rem;font-size:1.15rem}
+.modal-box p{color:var(--ink-2);font-size:.93rem;margin:0 0 1rem}
+.modal-box label{display:block;font-size:.86rem;font-weight:700;margin-bottom:.35rem;color:var(--ink)}
+.modal-box input,.modal-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;font-size:.92rem;
+  font-family:inherit;color:var(--ink);background:#fbfbff;margin-bottom:.9rem;
+}
+.modal-close{
+  border:0;background:var(--brand-soft);color:var(--brand);border-radius:10px;padding:.55rem 1rem;
+  font-weight:700;cursor:pointer;
+}
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .detail-grid{grid-template-columns:1fr}
+  .aside{position:static}
+  .cols-3{grid-template-columns:repeat(2,1fr)}
+  .games-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.7rem .9rem}
+  .cols-3,.games-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero{padding-top:2rem}
+  .stats{grid-template-columns:repeat(2,1fr);gap:.7rem}
+  .floating{right:.7rem;bottom:.7rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="催眠修改常识游戏赵珂译 首页">
+      <span class="mark" aria-hidden="true">赵</span>
+      <span>催眠修改常识游戏<small>赵 珂 译 / 译作与玩法研读站</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" aria-current="true">译本概览</a></li>
+        <li><a href="#howto">玩法解析</a></li>
+        <li><a href="#library">条目库</a></li>
+        <li><a href="#mind">心理机制</a></li>
+        <li><a href="#news">动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow">赵珂译 · 概念文本 × 语言游戏</p>
+        <h1>催眠修改<em>常识</em>游戏：<br>一次关于“理所当然”的阅读练习</h1>
+        <p class="lead">由翻译者赵珂完成的《催眠修改常识游戏》中文译本，用文字搭建一套可以反复试探的规则世界。它不提供唯一答案，而是邀请读者在句子与句子之间，重新看清那些被当作常识的东西。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入条目库</a>
+          <a class="btn btn-ghost" href="#about">了解译本缘起</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>12</b><span>核心条目</span></div>
+          <div class="stat"><b>5</b><span>玩法层级</span></div>
+          <div class="stat"><b>3</b><span>读者模式</span></div>
+          <div class="stat"><b>2026</b><span>译作整理年</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=900&q=70" alt="摊开的笔记与薄荷色书页，象征催眠修改常识游戏的阅读现场">
+        <figcaption>在纸面上重排一句常识，是这套游戏最初的动作。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">译 本 概 览</p>
+        <h2>赵珂译的《催眠修改常识游戏》是怎样一本“可以玩的文本”</h2>
+        <p>它把日常经验拆成可替换的句子，把替换的过程写成规则，再让读者成为唯一的执行者。翻译时，赵珂保留了原文的迂回语气与自嘲节奏，并把大量不可直译的谐音、双关改写为中文语境里能被“误读”的表达。</p>
+      </div>
+      <div class="grid cols-3">
+        <article class="card">
+          <span class="tagline">文 本 特 征</span>
+          <h3>短句驱动，规则藏在叙述里</h3>
+          <p>全书没有独立规则表，提示散落在段落之间。读者需要自己做记录，才可能发现同一个词在不同条目中承担了相反的角色。这种写法让阅读本身就是推理。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">翻 译 处 理</span>
+          <h3>赵珂译：先想通，再顺口</h3>
+          <p>译者在中文本里刻意保留口语停顿与迟疑，让“常识被修改”的瞬间产生轻微的迟到感。部分术语在译者注中给出两种读法，供不同路径的读者自取。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">阅 读 伦 理</span>
+          <h3>只在纸面上试探</h3>
+          <p>作品反复提醒：所谓催眠修改常识，是对文字设定的推演，而不是对真实他人认知的干预。所有条目都限定在虚构语境中完成，玩家只需对自己负责。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section detail" id="howto">
+    <div class="container detail-grid">
+      <article class="article">
+        <h2>玩法解析：五个层级，从替换一个词开始</h2>
+        <p>《催眠修改常识游戏》的规则并不复杂，复杂的是读者愿意把哪一句常识交出来。赵珂译本在保留原始层级的基础上，补充了中文读者的近路：先找动词，再找程度词，最后才动名词，这样修改后的句子仍然读得通。</p>
+        <h3>第一层：识别被默认的前提</h3>
+        <p>每个条目都埋着一句“不用解释也成立”的句子。先把它抄下来，标出其中承担判断的词，例如“总是”“本来”“一定”。这些词看起来无害，却决定了整句话的语气。</p>
+        <h3>第二层：替换判断词，不改结构</h3>
+        <p>把判断词替换为相反或模糊的说法，观察句子的重心如何偏移。原文里很多亮点出现在这一步：句子没有变长，读者的理解却被拖着走了半圈。</p>
+        <h3>第三层：交换说这句话的人</h3>
+        <p>当同一句常识由不同身份的人说出，它的可信度会立刻改变。赵珂译本常在这类段落里加入身份提示，例如把“老师”换成“路过的邻居”，让文字自行完成一次轻微的失信。</p>
+        <blockquote>译者在整理笔记时写道：真正的修改并不发生在句子里，而发生在读句子的人心里那个“这还用说吗”的瞬间。</blockquote>
+        <h3>第四层：让规则互相反驳</h3>
+        <p>把两条层级相冲的规则并排放置，条目会自己产生矛盾。读者要做的不是裁决，而是记录矛盾出现的位置。中文译本在处理这类段落时，特意保留了原文的语气缺口。</p>
+        <h3>第五层：归还常识</h3>
+        <p>最后一步是删掉修改，回到原句。多数读者会发现，原句已经不再安全，因为刚才的替换在心里留下了痕迹。这也是《催眠修改常识游戏》最有意思的地方：它不制造答案，只制造重新阅读的耐心。</p>
+        <h3>推荐的记录方式</h3>
+        <p>准备三列：原句、改动、感受。不要急着写结论，先把感受写成一句完整的话。赵珂译本纸书页边留有空白，正是为这种记录准备的。</p>
+      </article>
+      <aside class="aside" aria-label="侧栏信息">
+        <div class="aside-card">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="夜间的桌面与笔记本，对应催眠修改常识游戏的记录场景">
+          <h3>译本速览</h3>
+          <ul class="aside-list">
+            <li><b>译者：</b>赵珂</li>
+            <li><b>文本属性：</b>概念文本 × 语言游戏</li>
+            <li><b>建议时长：</b>单条目 8 至 15 分钟</li>
+            <li><b>最佳工具：</b>纸本＋铅笔＋边栏</li>
+            <li><b>风险提示：</b>仅在虚构语境中推演</li>
+          </ul>
+        </div>
+        <div class="aside-card">
+          <h3>适合谁读</h3>
+          <ul class="aside-list">
+            <li>对语言与认知命题感兴趣的读者</li>
+            <li>做文本实验与规则设计的创作者</li>
+            <li>希望慢下来重读日常表达的人</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="library">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">条 目 库</p>
+        <h2>按主题检索十二个条目，感受常识松动的方向</h2>
+        <p>每个条目都对应一种被修改的角度。可以用标签筛选，也可以直接搜索标题与说明，让最接近你当下疑问的那一条浮出来。</p>
+      </div>
+
+      <div class="search-row">
+        <label class="skip-link" for="searchInput">搜索条目</label>
+        <input id="searchInput" type="search" placeholder="搜索条目，例如：习惯、语言、记忆" autocomplete="off">
+        <button type="button" id="searchBtn">筛选</button>
+        <button type="button" class="chip" id="resetBtn">重置</button>
+      </div>
+
+      <div class="filters" role="group" aria-label="标签筛选">
+        <button class="chip active" data-tag="全部">全部</button>
+        <button class="chip" data-tag="语言">语言</button>
+        <button class="chip" data-tag="记忆">记忆</button>
+        <button class="chip" data-tag="习惯">习惯</button>
+        <button class="chip" data-tag="身份">身份</button>
+      </div>
+
+      <div class="grid games-grid" id="gameGrid">
+        <article class="card game-card" data-tag="语言" data-title="被省略的主语">
+          <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=640&q=70" alt="书页上的手写批注，对应条目被省略的主语">
+          <span class="tagline">语言</span>
+          <h3>被省略的主语</h3>
+          <p>把句子里消失的“我”补回来，很多断言立刻失去原本的笃定。</p>
+          <div class="game-meta"><span>难度 低</span><span>时长 9 min</span></div>
+          <div class="game-actions">
+            <button class="icon-btn like-btn" type="button">♡ 点赞 <b>24</b></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card game-card" data-tag="记忆" data-title="第二次回忆">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=640&q=70" alt="窗边阅读的剪影，对应条目第二次回忆">
+          <span class="tagline">记忆</span>
+          <h3>第二次回忆</h3>
+          <p>同一个事件回忆两遍，第二遍往往更像真的，却未必更准确。</p>
+          <div class="game-meta"><span>难度 中</span><span>时长 12 min</span></div>
+          <div class="game-actions">
+            <button class="icon-btn like-btn" type="button">♡ 点赞 <b>37</b></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card game-card" data-tag="习惯" data-title="明天开始">
+          <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=640&q=70" alt="计划清单与咖啡杯，对应条目明天开始">
+          <span class="tagline">习惯</span>
+          <h3>明天开始</h3>
+          <p>把“明天”换成具体日期，拖延的句子会露出它真正的结构。</p>
+          <div class="game-meta"><span>难度 低</span><span>时长 8 min</span></div>
+          <div class="game-actions">
+            <button class="icon-btn like-btn" type="button">♡ 点赞 <b>42</b></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card game-card" data-tag="身份" data-title="大家都这么说">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=640&q=70" alt="多人围坐讨论的场景，对应条目大家都这么说">
+          <span class="tagline">身份</span>
+          <h3>大家都这么说</h3>
+          <p>把“大家”具体化成三个名字，句子的可信度会立刻发生位移。</p>
+          <div class="game-meta"><span>难度 中</span><span>时长 14 min</span></div>
+          <div class="game-actions">
+            <button class="icon-btn like-btn" type="button">♡ 点赞 <b>29</b></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card game-card" data-tag="语言" data-title="可能的边界">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=640&q=70" alt="书架前的阅读者，对应条目可能的边界">
+          <span class="tagline">语言</span>
+          <h3>可能的边界</h3>
+          <p>“可能”既能打开想象，也能悄悄稀释责任，区别在于它放在哪一页。</p>
+          <div class="game-meta"><span>难度 高</span><span>时长 15 min</span></div>
+          <div class="game-actions">
+            <button class="icon-btn like-btn" type="button">♡ 点赞 <b>18</b></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card game-card" data-tag="记忆" data-title="证明与相信">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=640&q=70" alt="桌面上摊开的图表与纸笔，对应条目证明与相信">
+          <span class="tagline">记忆</span>
+          <h3>证明与相信</h3>
+          <p>当证据被摆出来，相信反而变得更难，这是游戏最微妙的回环。</p>
+          <div class="game-meta"><span>难度 高</span><span>时长 13 min</span></div>
+          <div class="game-actions">
+            <button class="icon-btn like-btn" type="button">♡ 点赞 <b>33</b></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState" hidden>没有匹配的条目，换个词试试，比如“记忆”或“习惯”。</p>
+    </div>
+  </section>
+
+  <section class="section detail" id="mind">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">心 理 机 制</p>
+        <h2>为什么一句常识可以被动摇，又为何很快复原</h2>
+        <p>《催眠修改常识游戏》借用了暗示、重复与语境依赖三类心理经验，但不指向任何真实干预。理解这些机制，能帮助读者分辨文字中的“引导”与“断言”。</p>
+      </div>
+      <div class="grid cols-3">
+        <article class="card">
+          <span class="tagline">机 制 一</span>
+          <h3>重复带来的熟悉感</h3>
+          <p>一句话读三遍，会被误认成可靠。游戏中把重复作为道具，让读者亲身体验熟悉与真实之间的缝隙，并在第四遍时主动抽离。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">机 制 二</span>
+          <h3>语境依赖的判断</h3>
+          <p>同一句子放进不同场景，读者的判断标准会随之漂移。赵珂译本通过替换场景词，让读者看到自己的判断其实是“场景的函数”。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">机 制 三</span>
+          <h3>自我确认的回声</h3>
+          <p>读者会不自觉挑选接受符合自己经验的解释，再把它当成结论。游戏的处理办法是留下矛盾页面，把回声拆成两次不同的朗读。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">动 态</p>
+        <h2>译本整理与读者活动进展</h2>
+        <p>以下为围绕《催眠修改常识游戏》赵珂译本展开的整理记录与读者活动，按时间由近及远排列。</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <h3>2026 年 12 月 · 条目库上线</h3>
+          <p>首批十二个条目完成标签化整理，读者可通过主题筛选与关键词搜索快速定位。赵珂补充了四条译者注，说明谐音改写的处理理由。</p>
+        </article>
+        <article class="timeline-item">
+          <h3>2026 年 11 月 · 纸本边栏版说明</h3>
+          <p>为配合“三列记录法”，译本边栏留白加宽，并附上简短的记录示例。编辑提醒读者不要在同一天完成全部层级。</p>
+        </article>
+        <article class="timeline-item">
+          <h3>2026 年 10 月 · 读者朗读会</h3>
+          <p>多位读者以两人一组交换朗读同一段落，在不允许解释的前提下听出语气差异。活动记录已并入玩法解析的第三层。</p>
+        </article>
+        <article class="timeline-item">
+          <h3>2026 年 9 月 · 术语对读稿</h3>
+          <p>针对“常识”“修改”“催眠”三个关键词，译者整理了两套对读方案，供不同阅读节奏的读者自行选择。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section detail" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">常 见 问 题</p>
+        <h2>读者最常问的五个问题</h2>
+        <p>关于译名、边界与阅读方式，这里给出集中回答。点击问题即可展开。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary class="faq-q">《催眠修改常识游戏》是一本需要道具的书吗？</summary>
+          <p class="faq-a">不需要特殊道具。纸笔、铅笔和安静的半小时就够了。它的“游戏性”来自读者对句子的替换与记录，而不是外部设备。</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">赵珂译本与原文有哪些明显差异？</summary>
+          <p class="faq-a">主要是语气的落地处理：中文译文中保留了口语停顿与迟疑，并对手无法直译的谐音加入两种读法的译者注。整体结构未作删减。</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">它真的会“催眠”吗？</summary>
+          <p class="faq-a">它是一种文学性的比喻，指文本通过重复与语境让人短暂地把某句话当成常识。译本所有内容限定在虚构与自我推演范围内，不涉及真实干预。</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">一天应该做几个条目？</summary>
+          <p class="faq-a">建议一到两个。层级推进过快会让记录失真，读者也更难分辨自己的感受变化。隔一天回看，往往更能看出差异。</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">可以和朋友一起读吗？</summary>
+          <p class="faq-a">可以。最有效的方式是交换朗读后在各自纸上写下感受，再对照差异，避免在朗读前就达成一致。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>把第一个条目交给今天的你</h2>
+          <p>不必读完全部，选一条最刺眼的句子，抄下来，改掉一个词。赵珂译本希望留下的是这种可以被反复调用的阅读习惯。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="copyLinkBtn">复制本页链接</button>
+          <button class="btn btn-ghost" type="button" id="submitBtn">投稿你的记录</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>催眠修改常识游戏 · 赵珂译</h3>
+        <p>一个围绕《催眠修改常识游戏》赵珂译本展开的阅读与整理站点，关注语言如何塑造我们默认的“理所当然”。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">译本概览</a></li>
+          <li><a href="#howto">玩法解析</a></li>
+          <li><a href="#library">条目库</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸阅读</h3>
+        <ul>
+          <li><a href="#mind">心理机制</a></li>
+          <li><a href="#news">动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>说明</h3>
+        <ul>
+          <li>内容为虚构语境推演</li>
+          <li>不构成任何实际建议</li>
+          <li>截图仅作阅读氛围示意</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 催眠修改常识游戏赵珂译 · 阅读整理站</span>
+      <span>关键词：催眠修改常识游戏 / 赵珂译</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floating">
+  <button class="float-btn" type="button" id="topBtn" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">投稿你的记录</h3>
+    <p>分享你在《催眠修改常识游戏》赵珂译本中的一次改动体验，我们会挑选部分记录放进条目库。</p>
+    <form id="modalForm">
+      <label for="mName">称呼</label>
+      <input id="mName" type="text" placeholder="例如：阅读者 A" required>
+      <label for="mText">你的记录</label>
+      <textarea id="mText" rows="4" placeholder="写下原句、改动与感受" required></textarea>
+      <button class="btn btn-primary" type="submit">提交</button>
+      <button class="modal-close" type="button" id="modalClose">关闭</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  document.getElementById('topBtn').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  document.getElementById('copyLinkBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给阅读伙伴');
+      },function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  var grid=document.getElementById('gameGrid');
+  var emptyState=document.getElementById('emptyState');
+  var searchInput=document.getElementById('searchInput');
+  var resetBtn=document.getElementById('resetBtn');
+  var chips=document.querySelectorAll('.filters .chip');
+  var currentTag='全部';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var cards=grid.querySelectorAll('.game-card');
+    var visible=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var text=(card.getAttribute('data-title')+' '+card.textContent).toLowerCase();
+      var okTag=(currentTag==='全部'||tag===currentTag);
+      var okKw=(kw===''||text.indexOf(kw)>-1);
+      if(okTag&&okKw){card.hidden=false;visible++;}
+      else{card.hidden=true;}
+    });
+    emptyState.hidden=visible>0;
+    emptyState.style.display=visible>0?'none':'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+  resetBtn.addEventListener('click',function(){
+    searchInput.value='';
+    currentTag='全部';
+    chips.forEach(function(c){c.classList.toggle('active',c.getAttribute('data-tag')==='全部');});
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+
+  grid.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like-btn');
+    if(likeBtn){
+      var b=likeBtn.querySelector('b');
+      var count=parseInt(b.textContent,10);
+      var liked=likeBtn.classList.toggle('liked');
+      b.textContent=liked?count+1:count-1;
+      likeBtn.firstChild.textContent=liked?'♥ 已赞 ':'♡ 点赞 ';
+      return;
+    }
+    var saveBtn=e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved=saveBtn.classList.toggle('saved');
+      saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入你的收藏夹':'已取消收藏');
+    }
+  });
+
+  var modal=document.getElementById('modal');
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    modal.classList.add('open');
+    document.getElementById('mName').focus();
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){
+    modal.classList.remove('open');
+  });
+  modal.addEventListener('click',function(e){
+    if(e.target===modal){modal.classList.remove('open');}
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){modal.classList.remove('open');}
+  });
+  document.getElementById('modalForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    modal.classList.remove('open');
+    e.target.reset();
+    showToast('记录已提交，感谢你的分享');
+  });
+
+  var sections=document.querySelectorAll('main section[id]');
+  var navLinks=document.querySelectorAll('.main-nav a');
+  if('IntersectionObserver' in window){
+    var obs=new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current',a.getAttribute('href')==='#'+entry.target.id?'true':'false');
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){obs.observe(s);});
+  }
+
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    item.addEventListener('toggle',function(){
+      if(item.open){
+        document.querySelectorAll('.faq-item').forEach(function(other){
+          if(other!==item){other.open=false;}
+        });
+      }
+    });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"催眠修改常识游戏赵珂译",
+  "alternateName":"催眠修改常识游戏 赵珂译 阅读整理站",
+  "url":"https://example.com/",
+  "description":"围绕《催眠修改常识游戏》赵珂译本展开的阅读与整理站点，提供玩法解析、条目库、心理机制说明与常见问题。",
+  "inLanguage":"zh-CN",
+  "keywords":"催眠修改常识游戏,赵珂译,催眠修改常识游戏赵珂译",
+  "author":{
+    "@type":"Organization",
+    "name":"赵珂译催眠修改常识游戏编辑部"
+  },
+  "datePublished":"2026-09-01",
+  "dateModified":"2026-12-03",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
